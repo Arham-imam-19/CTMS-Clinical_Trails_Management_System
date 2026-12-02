@@ -1,0 +1,11 @@
+Subject_ID,Age_Years,Gender,Reported_Symptom,Eligibility_Status,Screening_Notes
+SUB-201,38,Female,Persistent tension headache and generalized anxiety,PASSED,Meets ASHWA-GAD protocol inclusion criteria; baseline ECG & vitals normal
+SUB-202,45,Male,Chronic insomnia and daytime fatigue,PASSED,Sleep disturbance documented; HAM-A score within target window
+SUB-203,31,Female,Recurrent nausea and mild abdominal discomfort,PASSED,Gastric distress mild; baseline liver and kidney panel normal
+SUB-204,69,Male,High fever and severe abdominal pain,FAILED,Excluded: Exceeds protocol age threshold (>65 yrs) and active infection/pyrexia
+SUB-205,27,Female,Mild stress-induced fatigue with low energy,PASSED,Eligible; Pitta-Vata prakriti documented; signed e-consent
+SUB-206,54,Male,Acute burning chest pain radiating to left shoulder,FAILED,Excluded: Suspected acute coronary condition; referred immediately to cardiology
+SUB-207,42,Female,Morning joint stiffness and bilateral knee pain,PASSED,Sandhigata Vata evaluation complete; eligible for inclusion
+SUB-208,34,Male,Post-prandial dizziness and lightheadedness,PASSED,Orthostatic vitals stable; blood sugar normal
+SUB-209,72,Female,Uncontrolled hypertension and shortness of breath,FAILED,Excluded: Age > 65 and stage-2 hypertension (SBP > 160 mmHg)
+SUB-210,29,Male,General body ache and exercise-induced myalgia,PASSED,Vitals within normal limits; cleared for randomization
