@@ -40,10 +40,10 @@ export default function DashboardLayout({
   return (
     <div className="space-y-5">
       <div>
-        <div className="text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-1">
-          Staff Portal &mdash; AIIA CLINICAL GATEWAY
+        <div className="text-[11px] font-bold uppercase tracking-wider text-aiia-700 mb-1">
+          Staff Portal &mdash; AIIA Clinical Gateway
         </div>
-        <h2 className="text-base font-semibold tracking-tight text-slate-900">
+        <h2 className="text-lg font-bold tracking-tight text-slate-900">
           {dashboard.title}
         </h2>
         <p className="text-sm text-slate-500">{dashboard.subtitle}</p>
